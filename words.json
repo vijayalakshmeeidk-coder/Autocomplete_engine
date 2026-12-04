@@ -1,0 +1,83 @@
+[
+    {"word":"print()","language":"Python","popularity":98},
+    {"word":"print","language":"Python","popularity":95},
+    {"word":"private","language":"Java","popularity":75},
+    {"word":"property","language":"Python","popularity":65},
+    {"word":"primary key","language":"SQL","popularity":80},
+    {"word":"printf()","language":"C","popularity":90},
+    {"word":"println()","language":"Java","popularity":85},
+    {"word":"Promise","language":"JavaScript","popularity":90},
+    {"word":"prototype","language":"JavaScript","popularity":75},
+    {"word":"prompt()","language":"JavaScript","popularity":80},
+
+    {"word":"function","language":"JavaScript","popularity":99},
+    {"word":"for loop","language":"Python","popularity":95},
+    {"word":"foreach","language":"JavaScript","popularity":80},
+    {"word":"format()","language":"Python","popularity":85},
+    {"word":"float","language":"Python","popularity":90},
+    {"word":"filter()","language":"Python","popularity":85},
+    {"word":"finally","language":"Python","popularity":80},
+    {"word":"fetch()","language":"JavaScript","popularity":95},
+
+    {"word":"class","language":"Python","popularity":98},
+    {"word":"constructor","language":"Java","popularity":90},
+    {"word":"continue","language":"Python","popularity":85},
+    {"word":"const","language":"JavaScript","popularity":95},
+    {"word":"console.log()","language":"JavaScript","popularity":98},
+    {"word":"callback","language":"JavaScript","popularity":80},
+    {"word":"compile","language":"C","popularity":85},
+
+    {"word":"array","language":"JavaScript","popularity":98},
+    {"word":"append()","language":"Python","popularity":90},
+    {"word":"async","language":"JavaScript","popularity":95},
+    {"word":"await","language":"JavaScript","popularity":95},
+    {"word":"abstract","language":"Java","popularity":75},
+
+    {"word":"dictionary","language":"Python","popularity":95},
+    {"word":"dataframe","language":"Python","popularity":80},
+    {"word":"database","language":"SQL","popularity":95},
+    {"word":"delete","language":"SQL","popularity":90},
+    {"word":"def","language":"Python","popularity":98},
+
+    {"word":"exception","language":"Python","popularity":85},
+    {"word":"extends","language":"Java","popularity":80},
+    {"word":"export","language":"JavaScript","popularity":90},
+    {"word":"event listener","language":"JavaScript","popularity":85},
+    {"word":"element","language":"HTML","popularity":90},
+
+    {"word":"import","language":"Python","popularity":98},
+    {"word":"inheritance","language":"Java","popularity":85},
+    {"word":"interface","language":"Java","popularity":90},
+    {"word":"index","language":"SQL","popularity":90},
+    {"word":"input","language":"Python","popularity":95},
+
+    {"word":"lambda","language":"Python","popularity":85},
+    {"word":"list","language":"Python","popularity":98},
+    {"word":"length","language":"JavaScript","popularity":95},
+    {"word":"localStorage","language":"JavaScript","popularity":85},
+
+    {"word":"object","language":"JavaScript","popularity":98},
+    {"word":"override","language":"Java","popularity":80},
+    {"word":"onclick","language":"HTML","popularity":85},
+    {"word":"open()","language":"Python","popularity":90},
+
+    {"word":"return","language":"Python","popularity":99},
+    {"word":"range()","language":"Python","popularity":95},
+    {"word":"reduce()","language":"JavaScript","popularity":85},
+    {"word":"recursion","language":"Python","popularity":80},
+    {"word":"request","language":"Python","popularity":85},
+
+    {"word":"string","language":"Python","popularity":98},
+    {"word":"sort()","language":"Python","popularity":95},
+    {"word":"slice()","language":"JavaScript","popularity":85},
+    {"word":"super","language":"Python","popularity":80},
+
+    {"word":"try","language":"Python","popularity":95},
+    {"word":"tuple","language":"Python","popularity":85},
+    {"word":"type","language":"Python","popularity":90},
+    {"word":"this","language":"JavaScript","popularity":98},
+
+    {"word":"while loop","language":"Python","popularity":95},
+    {"word":"window","language":"JavaScript","popularity":85},
+    {"word":"write()","language":"Python","popularity":80}
+]
