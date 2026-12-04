@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevComplete IDE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div class="brand">
+            <span class="brand-icon">&lt;/&gt;</span>
+            DevComplete
+        </div>
+
+        <div class="top-title">
+            AUTOCOMPLETE ENGINE
+        </div>
+
+        <div class="status">
+            <span></span> Engine Online
+        </div>
+
+    </header>
+
+
+    <div class="workspace">
+
+        <aside class="sidebar">
+
+            <h4>EXPLORER</h4>
+
+            <div class="folder">📁 MY PROJECT</div>
+
+            <button class="file active" data-file="main.py">
+                🐍 main.py
+            </button>
+
+            <button class="file" data-file="script.js">
+                JS script.js
+            </button>
+
+            <button class="file" data-file="Main.java">
+                ☕ Main.java
+            </button>
+
+            <button class="file" data-file="index.html">
+                🌐 index.html
+            </button>
+
+            <button class="file" data-file="style.css">
+                🎨 style.css
+            </button>
+
+            <button class="file" data-file="query.sql">
+                ▤ query.sql
+            </button>
+
+        </aside>
+
+
+        <main class="editor-area">
+
+            <div class="tab-bar">
+
+                <div class="tab" id="fileTab">
+                    🐍 main.py
+                </div>
+
+            </div>
+
+
+            <div class="editor">
+
+                <div class="line-numbers" id="lineNumbers">
+                    1
+                </div>
+
+                <div class="editor-content">
+
+                    <textarea
+                        id="codeEditor"
+                        spellcheck="false"
+                        autocomplete="off"
+                        autocapitalize="off"
+                        placeholder="# Start writing your code here..."
+                    ></textarea>
+
+
+                    <div id="ghostText">  </div>
+
+                    <div id="suggestionBox" class="suggestions hidden">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="editor-status">
+
+                <span id="languageStatus">Python</span>
+
+                <span>UTF-8</span>
+
+                <span>DevComplete Engine</span>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <section class="engine-panel">
+
+        <div class="panel-heading">
+
+            <h3>ENGINE PERFORMANCE</h3>
+
+            <span>LIVE</span>
+
+        </div>
+
+
+        <div class="metrics">
+
+            <div class="metric">
+                <small>DATASET SIZE</small>
+                <strong id="totalWords">0</strong>
+            </div>
+
+            <div class="metric">
+                <small>MATCHES FOUND</small>
+                <strong id="matches">0</strong>
+            </div>
+
+            <div class="metric">
+                <small>TRIE OPERATIONS</small>
+                <strong id="operations">0</strong>
+            </div>
+
+            <div class="metric">
+                <small>SEARCH TIME</small>
+                <strong id="searchTime">0 ms</strong>
+            </div>
+
+        </div>
+
+        <div class="engine-note" id="engineNote">
+            Start typing to activate the autocomplete engine.
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
